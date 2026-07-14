@@ -1,0 +1,89 @@
+                                               Initial Dataset Structure
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: bike_data
+Observations:  24
+Variables:     12
+
+Variables (in alphabetical order):
+
+  #  Variable           Type    Len  Format  Label
+---  -----------------  ----  -----  ------  -----
+  1  Functioning_Day    Char      3          
+  2  Holiday            Char     10          
+  3  Hour                Num      8          
+  4  Humidity            Num      8          
+  5  Rainfall            Num      8          
+  6  Rented_Bike_Count   Num      8          
+  7  Seasons            Char      6          
+  8  Snowfall            Num      8          
+  9  Solar_Radiation     Num      8          
+ 10  Temperature         Num      8          
+ 11  Visibility          Num      8          
+ 12  Wind_speed          Num      8          
+
+-------------------------------------------------------------------------------
+
+                                          Binary Outcome Variable Distribution
+
+                                                   The FREQ Procedure
+
+Rented_Bike_Count    Frequency    Percent
+------------------------------------------
+78                           1      4.17
+100                          1      4.17
+107                          1      4.17
+173                          1      4.17
+181                          1      4.17
+204                          1      4.17
+254                          1      4.17
+390                          1      4.17
+431                          1      4.17
+460                          1      4.17
+490                          1      4.17
+502                          1      4.17
+560                          1      4.17
+611                          1      4.17
+700                          1      4.17
+745                          1      4.17
+760                          1      4.17
+812                          1      4.17
+905                          1      4.17
+930                          1      4.17
+980                          1      4.17
+1100                         1      4.17
+1200                         1      4.17
+1350                         1      4.17
+                                       Final Dataset Structure After Preparation
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: bike_data_prep
+Observations:  24
+Variables:     12
+
+Variables (in alphabetical order):
+
+  #  Variable           Type    Len  Format  Label
+---  -----------------  ----  -----  ------  -----
+  1  Functioning_Day    Char      3          
+  2  Holiday            Char     10          
+  3  Hour                Num      8          
+  4  Humidity            Num      8          
+  5  Rainfall            Num      8          
+  6  Rented_Bike_Count   Num      8          
+  7  Seasons            Char      6          
+  8  Snowfall            Num      8          
+  9  Solar_Radiation     Num      8          
+ 10  Temperature         Num      8          
+ 11  Visibility          Num      8          
+ 12  Wind_speed          Num      8          
+
+-------------------------------------------------------------------------------
+
+

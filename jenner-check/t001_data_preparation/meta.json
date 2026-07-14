@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_preparation",
+  "source_file": "Project221.sas",
+  "source_blob_sha": "12523db4294c43fd38ac34c9a4c3d4dd200088b8",
+  "source_commit": "94448405caa9713fe13c456265e20f5e720f0601",
+  "notes": "Data-prep section: PROC FORMAT (4 formats), categorical recodes, PROC CONTENTS, PROC FREQ on outcome. External mydata.group_9_train replaced with 24-row Seoul-bike mock of same schema."
+}

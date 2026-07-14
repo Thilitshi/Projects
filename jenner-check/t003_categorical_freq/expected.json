@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-07-14T10:43:51Z",
+  "_captured_run_id": "r_d884719ed495442d89d5f1fa5241707e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 24 rows from mydata.group_9_train.",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

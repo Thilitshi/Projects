@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-14T10:43:51Z",
+  "_captured_run_id": "r_1271c0aa59d04bb0a0d58d479f12bd78",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote mydata.group_9_train (24 rows, 12 columns).",
+    "NOTE: FORMAT YEARSTATE defined (6 ranges).",
+    "NOTE: PROC CONTENTS completed: 24 observations, 12 variables",
+    "NOTE: Wrote bike_data_prep (24 rows, 12 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

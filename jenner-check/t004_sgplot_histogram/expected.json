@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-07-14T10:43:51Z",
+  "_captured_run_id": "r_7fe2eb5f7383446fb4709f578696dec8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote bike_data_prep (24 rows, 12 columns).",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
