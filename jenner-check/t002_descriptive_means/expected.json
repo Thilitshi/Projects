@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-07-14T10:46:40Z",
+  "_captured_run_id": "r_8715b6029dc24cc1af2afc5f182951d6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 18 rows from DATALINES.",
+    "NOTE: Wrote bike_data_prep (18 rows, 12 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

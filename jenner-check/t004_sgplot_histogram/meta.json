@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_sgplot_histogram",
+  "source_file": "Project221.sas",
+  "source_blob_sha": "12523db4294c43fd38ac34c9a4c3d4dd200088b8",
+  "source_commit": "94448405caa9713fe13c456265e20f5e720f0601",
+  "notes": "PROC SGPLOT histogram+density for Temperature and Humidity (completes the truncated final statement), against 24-row mock; emits SVG/PNG plots."
+}

@@ -1,0 +1,28 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260714T061458Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library MYDATA uses 1 concatenated paths.
+NOTE: DATA mydata.group_9_train
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote mydata.group_9_train (24 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bike_data_prep
+
+
+NOTE: Read 24 rows from mydata.group_9_train.
+NOTE: Wrote bike_data_prep (24 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=bike_data_prep
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: PROC SGPLOT data=bike_data_prep
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+
